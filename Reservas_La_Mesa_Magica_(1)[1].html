@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Reservas La Mesa Mágica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div class="encabezado">
+    <h1>Reservas La Mesa Mágica</h1>
+
+    <p>En esta página podrás reservar mesa en nuestro restaurante a través del siguiente formulario:</p>
+
+</div>
+<img src="italiano.jpg" alt="salon italiano" class="img-izquierda rotar">
+<img src="mediterraneo.jpg" alt="salon mediterraneo" class="img-derecha rotar">
+
+
+<br>
+<br>
+    <!-- Salones -->
+    <form>
+        <label for="salon">Salon a elegir</label>
+        <select id="salon" name="tipo-de-salon">
+            <option value="mediterraneo">Mediterráneo</option>
+            <option value="japones">Japonés</option>
+            <option value="asiatico">Asiático</option>
+            <option value="italiano" selected>Italiano</option>
+            <option value="mejicano">Mejicano</option>
+        </select>
+    </form>
+
+    <!-- Número de personas -->
+    <h2>Número de personas</h2>
+    <form>
+        <label for="personas">Elige el número de personas</label>
+        <select id="personas" name="numero-de-personas">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+            <option value="13">13</option>
+            <option value="14">14</option>
+            <option value="15">15</option>
+            <option value="16">16</option>
+            <option value="17">17</option>
+            <option value="18">18</option>
+            <option value="19">19</option>
+            <option value="20" selected>20</option>
+        </select>
+    </form>
+    
+
+    <!-- Fecha -->
+    <h2>Fecha</h2>
+    <form>
+        <input type="date">
+    </form>
+
+    <!-- Titular de la reserva -->
+    <h2>Titular de la reserva</h2>
+    <form>
+        <label for="fname">Nombre:</label><br>
+        <input type="text" id="fname" name="fname"><br>
+        
+        <label for="lname">Apellidos:</label><br>
+        <input type="text" id="lname" name="lname"><br>
+    </form>
+
+    <!-- Teléfono -->
+    <h2>Teléfono de contacto</h2>
+    <form>
+        <input type="number">
+    </form>
+    <img src="mejicano.jpg" alt="salon mejicano" class="img-izquierda rotar">
+    <img src="asiatico.jpg" alt="salon asiatico" class="img-derecha rotar">
+
+    <!-- Botón -->
+    <button onclick="alert('Reserva realizada con éxito!')">Enviar</button>
+
+    <!-- Enlace -->
+    <a href="restaurante.html">Vuelve a la página principal</a>
+    <div class="clear"></div>
+
+</body>
+</html>

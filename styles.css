@@ -1,0 +1,221 @@
+body {
+  background-color: #f1b1e4; 
+}
+/*Alinear el texto */
+p {
+    text-align: center;
+}
+  /*Alinear la imagen del restaurante*/
+  .image-container {
+    display: block;
+    margin: 0 auto;
+    width: 300px;  /* tamaño mediano */
+    height: auto;
+}
+/*keyframes sirev para crear la animacion*/
+  @keyframes flotarEncabezado {
+    0% {
+      /* Estado inicial: posición normal (traslación 0px en eje Y) */
+      transform: translateY(0);
+    }
+    50% {
+      /* Punto medio: se mueve 10 píxeles hacia abajo */
+      transform: translateY(10px);
+    }
+    100% {
+      /* Estado final: vuelve a la posición normal */
+      transform: translateY(0);
+    }
+  }
+  .encabezado {
+    background-color:  #ecdae8; /* Color rosa claro */
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2); /* Sombra larga hacia abajo */
+    padding: 20px; /* Asegura que la sombra no toque el contenido */
+    margin: 20px;
+    /*Aqui se añade flotarEncabezado el cual ha sido creado con el keyframes anterior*/
+    animation-name: flotarEncabezado;
+    animation-duration: 4s;          /* La animación completa dura 4 segundos */
+    animation-iteration-count: infinite; /* Se repite infinitamente */
+    /*Esto hace que disminuya la velocidad de la animacion al final*/
+    animation-timing-function: ease-in-out;
+}
+  
+  /*el boton*/
+  /*botones de la pagina principal*/
+  .button-container {
+    text-align: center;
+    margin: 20px 0;
+  }
+  /* color del boton*/
+  /*esta definida al final de las lineas del href*/
+  .button {
+    display: inline-block;
+    padding: 5px 12px;
+    font-size: 12px;
+    background-color: #e0079f;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 5px;
+    transition: background 0.3s;
+  }
+  /*esto es para cuando te situas encima del boton se oscurezca*/
+  .button:hover {
+    background-color: #b3067f;
+  }
+  
+  /*cada vez que hay un h3 se pone asi*/
+  h3 {
+    text-align: center;
+    color: rgb(35, 105, 44);
+  }
+  
+  /* la informacion del contacto */
+  .info-contacto {
+    color: rgb(35, 105, 44);
+    margin-top: 30px;
+  }
+  /* este es para el enlace de abajo y poder volver a la pagina principal; lo pone verde y centrado*/
+  a {
+    display: block;
+    margin-top: 20px;
+    color: rgb(5, 80, 28);
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  /*este es para que el enlace este subrayado cuando situes el cursor encima de el*/
+  a:hover {
+    text-decoration: underline;
+  }  
+
+
+/* cada vez que aparece un h1 se pone asi*/
+h1 {
+    text-align: center;
+    font-style: italic;
+    color: grey;
+}
+
+/*cada vez que hay un form esta en centro centrado */
+form {
+    text-align: center;
+}
+
+
+/* Botón de enviar */
+button {
+    display: block;
+    margin: 20px auto;
+}
+
+
+/* cuando hay un h2 se pone de esta manera*/
+h2 {
+  text-align: center;
+  color: rgb(2, 10, 54);
+  margin: 0.25rem 0 0.75rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+
+/*hace que cada vez que haya una tabla la ponga en el centro*/
+.tabla-centro {
+  width: 70%;
+  border: 3px solid rgb(134, 0, 139);
+  margin: 0 auto; /* Reemplaza align="center" */
+  border-collapse: collapse;
+}
+
+/* hace que los bordes de la tabla sean morados (se llama azul pq al principio eran azules y luego cambie el color) */
+.borde-azul {
+  border: 2px solid rgb(134, 0, 139);
+  padding: 5px;
+}
+
+/* los 2 siguientes hacen que las imagenes floten a la izquierda o derecha segun se indique */
+.img-izq {
+  float: left;
+  width: 100px;
+  height: 100px;
+}
+
+.img-der {
+  float: right;
+  width: 100px;
+  height: 100px;
+}
+
+/* cuando pasas el cursor por encima la imagen se agranda y tiene una pequeña sombra morada por debajo */
+.contenedor-imagen img:hover {
+  transform: scale(1.5);
+  box-shadow: 0 10px 20px rgba(109, 36, 226, 0.2);
+}
+/*son las cajitas que estan en los titulos del menu; color blanco y ligera sombra negra hacia abjo asegurandose de que no toca el contenido de debajo*/
+.cajita {
+  background-color:  #ffffff; 
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2); 
+  padding: 5px; 
+  margin: 10px;
+}
+/*estas imagenes hacen que floten a la derecha o izquierda segun se indique pero sin ajustarlas al tamaño como el "img-izq o img-der" que he creado anteriormente*/
+.img-derecha {
+  float: right;
+}
+.img-izquierda {
+  float: left;
+}
+/*indica que ningún elemento puede flotar ni a la izquierda ni a la derecha de las imagenes puestas anteriormente*/
+.clear {
+  clear: both; 
+}
+/*contenedor grid*/
+.container-grid {
+  display: grid;
+  grid-template-columns: 250px 1fr; 
+  grid-template-rows: max-content;
+  min-height: 100vh; 
+}
+/*barra lateral*/
+.sidebar {
+  background-color: #f0f0f0;
+  color: black;
+  padding: 20px;
+}
+/*esto va con la columna lateral, con el main pq si no estaba puesto se me bajaba toda la informacion*/
+.content {
+}
+/*para poner las listas debajo de los titulos en la pagina principal*/
+.bloque {
+  text-align: center;   
+  margin-bottom: 40px;  
+}
+.bloque ul,
+.bloque ol {
+    display: inline-block; /* Hace que la lista esté debajo del título */
+    text-align: left;      /* Mantiene los ítems alineados a la izquierda */
+    margin-top: 10px;
+}
+/*flexbox en la del contacto*/
+.formulario {
+  display: flex;
+  flex-direction: column; /* vertical */
+  gap: 15px; /* Espacios */
+  max-width: 400px; 
+  margin: 20px auto; /* Centra el formulario */
+  background: white;    /* Color de la caja */
+  padding: 25px;       
+  border-radius: 12px;      /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* Sombra de la cja */
+  justify-content: center; /* c.vertical */
+  align-items: center;  /*c. horizontal*/
+}
+.rotar {
+  width: 200px;              /* tamaño opcional */
+  transition: transform 0.5s ease; /* suaviza la animación */
+}
+
+.rotar:hover {
+  transform: rotate(360deg); /* gira la imagen */
+}
